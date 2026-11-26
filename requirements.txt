@@ -1,0 +1,25 @@
+# Python 3.13. Also needs Ollama running locally with:  ollama pull qwen3.5:9b
+# Pinned to the versions this project was developed and evaluated with.
+
+# retrieval + generation
+chromadb==1.5.9
+sentence-transformers==5.6.0
+torch==2.13.0
+transformers==5.14.1
+numpy==2.5.1
+ollama==0.6.2
+pydantic==2.13.4
+langgraph==1.2.9
+
+# PDF parsing (index build)
+pymupdf==1.28.0
+pymupdf4llm==1.28.0
+
+# interfaces
+typer==0.27.0
+mcp==1.28.1
+
+# notebooks (exploration phases only)
+jupyterlab==4.6.2
+ipykernel==7.3.0
+faiss-cpu==1.14.3

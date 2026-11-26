@@ -1,0 +1,9 @@
+{"mode": "dense", "k": 4, "paper_hit": 29, "facts": 25, "ms": 11.0, "missing": ["f06r", "f10r", "f11r", "f14r", "f15r", "f22r", "f25r", "f31r", "f32r", "c01r", "c04r"]}
+{"mode": "dense", "k": 6, "paper_hit": 31, "facts": 27, "ms": 5.9, "missing": ["f06r", "f11r", "f14r", "f15r", "f22r", "f25r", "f32r", "c01r", "c04r"]}
+{"mode": "dense", "k": 8, "paper_hit": 31, "facts": 29, "ms": 6.0, "missing": ["f06r", "f11r", "f14r", "f15r", "f25r", "f32r", "c04r"]}
+{"mode": "hybrid", "k": 4, "paper_hit": 30, "facts": 25, "ms": 10.8, "missing": ["f06r", "f10r", "f13r", "f14r", "f22r", "f24r", "f25r", "f27r", "f31r", "f32r", "c04r"]}
+{"mode": "hybrid", "k": 6, "paper_hit": 30, "facts": 28, "ms": 13.1, "missing": ["f06r", "f13r", "f14r", "f22r", "f24r", "f25r", "f31r", "f32r"]}
+{"mode": "hybrid", "k": 8, "paper_hit": 32, "facts": 32, "ms": 9.3, "missing": ["f06r", "f14r", "f24r", "f31r"]}
+{"mode": "rerank", "k": 4, "paper_hit": 31, "facts": 24, "ms": 127.1, "missing": ["f01r", "f06r", "f08r", "f11r", "f13r", "f20r", "f22r", "f24r", "f25r", "f27r", "f31r", "c01r"]}
+{"mode": "rerank", "k": 6, "paper_hit": 31, "facts": 29, "ms": 137.6, "missing": ["f01r", "f06r", "f11r", "f13r", "f24r", "f27r", "f31r"]}
+{"mode": "rerank", "k": 8, "paper_hit": 32, "facts": 29, "ms": 135.9, "missing": ["f01r", "f06r", "f11r", "f13r", "f24r", "f27r", "f31r"]}

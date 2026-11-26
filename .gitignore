@@ -1,0 +1,22 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated data: rebuild with notebooks/04_index_full_corpus.ipynb
+data/chroma_store/
+notebooks/chroma_store/
+logs/
+
+# Eval: keep scores + summaries, not raw query logs (they hold paper excerpts, 4 MB+)
+eval/results/*/queries.jsonl
+
+# Source PDFs live outside the repo (copyrighted papers); never commit them
+*.pdf
+
+# Write-up drafts and stray files (not project code)
+Medium/
+LinkedIn/
+sample-image.jpeg
+*:Zone.Identifier
