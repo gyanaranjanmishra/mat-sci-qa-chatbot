@@ -142,3 +142,7 @@ tasks/todo.md         phase-by-phase plan and lab notebook
 
 Run the tests with `.venv/bin/python scripts/test_retry_edge.py` (likewise
 `test_router.py`, `test_context_budget.py`).
+
+## License
+
+MIT, see [LICENSE](LICENSE). The research papers the index is built from are not included and are not covered by this license.
